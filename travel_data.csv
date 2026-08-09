@@ -1,0 +1,99 @@
+city,interest,budget,solo,recommendation
+Berlin,lake,0,yes,Müggelsee
+Berlin,nature,0,yes,Tiergarten
+Berlin,history,20,no,Brandenburg Gate
+Berlin,food,10,yes,Kreuzberg
+Berlin,city,20,no,Alexanderplatz
+Berlin,history,0,yes,Berlin Wall Memorial
+Berlin,lake,20,no,Wannsee
+Berlin,lake,0,yes,Platz der Brücke
+Berlin,history,20,no,Reichstag Building
+Berlin,nature,0,yes,Victoria Park
+Schwerin,history,0,yes,Schwerin Castle
+Schwerin,history,15,no,Schwerin Castle
+Schwerin,city,20,no,Schwerin Old Town
+Schwerin,nature,0,yes,Schweriner See
+Schwerin,nature,20,no,Schwerin Castle Garden
+Schwerin,nature,0,yes,Schwerin Lake
+Munich,nature,0,yes,English Garden
+Munich,history,20,no,Marienplatz
+Munich,food,10,yes,Viktualienmarkt
+Munich,city,30,no,Olympic Park
+Munich,nature,20,no,Nymphenburg Palace
+Munich,history,10,yes,Deutsches Museum
+Munich,nature,0,no,Isar River
+Hamburg,city,0,yes,Speicherstadt
+Hamburg,history,10,no,Miniatur Wunderland
+Hamburg,lake,0,yes,Alster Lake
+Hamburg,food,15,no,Fischmarkt
+Hamburg,nature,0,yes,Planten un Blomen
+Frankfurt,city,0,yes,Römerberg
+Frankfurt,history,10,no,Goethe House
+Frankfurt,nature,10,yes,Palmengarten
+Frankfurt,food,15,no,Kleinmarkthalle
+Frankfurt,city,20,no,Main Tower
+Cologne,history,0,yes,Cologne Cathedral
+Cologne,city,0,no,Hohenzollern Bridge
+Cologne,food,15,no,Belgian Quarter
+Cologne,nature,0,yes,Rheinpark
+Cologne,history,20,no,Roman-Germanic Museum
+Dresden,history,0,yes,Frauenkirche
+Dresden,city,0,no,Brühl's Terrace
+Dresden,nature,10,yes,Großer Garten
+Dresden,food,15,no,Neustadt Food Area
+Dresden,history,20,no,Zwinger Palace
+Stuttgart,nature,0,yes,Schlossgarten
+Stuttgart,city,0,no,Schlossplatz
+Stuttgart,history,20,no,Mercedes-Benz Museum
+Stuttgart,food,15,no,Markthalle Stuttgart
+Stuttgart,nature,20,no,Wilhelma
+Leipzig,city,0,yes,Augustusplatz
+Leipzig,history,0,no,St. Thomas Church
+Leipzig,nature,0,yes,Clara-Zetkin Park
+Leipzig,food,15,no,KarLi Food Area
+Leipzig,history,20,no,Monument to the Battle of the Nations
+Paris,history,20,no,Eiffel Tower
+Paris,history,10,yes,Louvre Museum
+Paris,nature,0,yes,Luxembourg Gardens
+Paris,food,15,no,Le Marais
+Paris,city,20,no,Montmartre
+Rome,history,20,no,Colosseum
+Rome,history,10,yes,Roman Forum
+Rome,nature,0,yes,Villa Borghese
+Rome,food,15,no,Trastevere
+Rome,city,20,no,Trevi Fountain
+Barcelona,history,20,no,Sagrada Familia
+Barcelona,history,10,yes,Gothic Quarter
+Barcelona,nature,0,yes,Park Guell
+Barcelona,food,15,no,La Boqueria
+Barcelona,city,20,no,La Rambla
+Amsterdam,history,20,no,Rijksmuseum
+Amsterdam,history,10,yes,Anne Frank House
+Amsterdam,nature,0,yes,Vondelpark
+Amsterdam,food,15,no,Foodhallen
+Amsterdam,city,20,no,Dam Square
+Vienna,history,20,no,Schonbrunn Palace
+Vienna,history,10,yes,St Stephen's Cathedral
+Vienna,nature,0,yes,Stadtpark
+Vienna,food,15,no,Naschmarkt
+Vienna,city,20,no,Belvedere Palace
+Prague,history,20,no,Prague Castle
+Prague,history,10,yes,Charles Bridge
+Prague,nature,0,yes,Petrin Hill
+Prague,food,15,no,Old Town Food Area
+Prague,city,20,no,Old Town Square
+Zurich,history,20,no,Swiss National Museum
+Zurich,history,10,yes,Old Town Zurich
+Zurich,nature,0,yes,Uetliberg
+Zurich,food,15,no,Niederdorf
+Zurich,city,20,no,Bahnhofstrasse
+Brussels,history,20,no,Atomium
+Brussels,history,10,yes,Grand Place
+Brussels,nature,0,yes,Parc du Cinquantenaire
+Brussels,food,15,no,Saint Catherine Food Area
+Brussels,city,20,no,Mont des Arts
+Copenhagen,history,20,no,Rosenborg Castle
+Copenhagen,history,10,yes,National Museum of Denmark
+Copenhagen,nature,0,yes,King's Garden
+Copenhagen,food,15,no,Torvehallerne
+Copenhagen,city,20,no,Tivoli Gardens
